@@ -1,0 +1,30 @@
+<header class="site-header" [class.is-open]="isMenuOpen()">
+  <a class="site-header__brand" href="#inicio" (click)="closeMenu()">
+    {{ profile().name }}
+  </a>
+
+  <button
+    class="site-header__toggle"
+    type="button"
+    [attr.aria-expanded]="isMenuOpen()"
+    [attr.aria-label]="isMenuOpen() ? profile().navigationLabels.close : profile().navigationLabels.open"
+    (click)="toggleMenu()"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="site-header__nav" [attr.aria-label]="profile().navigationLabels.primary">
+    @for (item of profile().navigation; track item.sectionId) {
+      <a
+        [href]="item.href"
+        [class.is-active]="activeSection() === item.sectionId"
+        [attr.aria-current]="activeSection() === item.sectionId ? 'page' : null"
+        (click)="closeMenu()"
+      >
+        {{ item.label }}
+      </a>
+    }
+  </nav>
+</header>

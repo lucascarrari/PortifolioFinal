@@ -1,0 +1,26 @@
+<svg width="960" height="630" viewBox="0 0 960 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Wedding Manager</title>
+  <desc id="desc">Painel de gestão de casamento com indicadores, convidados e finanças.</desc>
+  <rect width="960" height="630" fill="#07100F"/>
+  <rect x="52" y="52" width="856" height="526" rx="24" fill="#111B1A" stroke="#2E4742" stroke-width="2"/>
+  <rect x="88" y="96" width="784" height="70" rx="14" fill="#1A2A28"/>
+  <circle cx="126" cy="131" r="18" fill="#F6C66A"/>
+  <rect x="160" y="116" width="190" height="16" rx="8" fill="#EAF7F2"/>
+  <rect x="160" y="140" width="128" height="10" rx="5" fill="#8EA39B"/>
+  <rect x="700" y="113" width="132" height="36" rx="18" fill="#37F0A0"/>
+  <rect x="88" y="204" width="230" height="126" rx="16" fill="#162422" stroke="#24423B"/>
+  <rect x="365" y="204" width="230" height="126" rx="16" fill="#162422" stroke="#24423B"/>
+  <rect x="642" y="204" width="230" height="126" rx="16" fill="#162422" stroke="#24423B"/>
+  <rect x="116" y="232" width="82" height="12" rx="6" fill="#74D8FF"/>
+  <rect x="116" y="260" width="130" height="32" rx="8" fill="#EAF7F2"/>
+  <rect x="393" y="232" width="106" height="12" rx="6" fill="#F6C66A"/>
+  <path d="M408 292C430 250 482 246 511 292" stroke="#37F0A0" stroke-width="10" stroke-linecap="round"/>
+  <rect x="670" y="232" width="76" height="12" rx="6" fill="#FF8F70"/>
+  <rect x="670" y="260" width="142" height="12" rx="6" fill="#8EA39B"/>
+  <rect x="670" y="285" width="108" height="12" rx="6" fill="#8EA39B"/>
+  <rect x="88" y="374" width="500" height="132" rx="16" fill="#162422" stroke="#24423B"/>
+  <rect x="626" y="374" width="246" height="132" rx="16" fill="#162422" stroke="#24423B"/>
+  <path d="M126 470V428M178 470V410M230 470V444M282 470V400M334 470V424M386 470V388M438 470V436M490 470V414" stroke="#74D8FF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="748" cy="440" r="46" stroke="#37F0A0" stroke-width="18"/>
+  <path d="M748 394A46 46 0 0 1 794 440" stroke="#F6C66A" stroke-width="18" stroke-linecap="round"/>
+</svg>

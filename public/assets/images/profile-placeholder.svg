@@ -1,0 +1,12 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Foto de perfil placeholder</title>
+  <desc id="desc">Retrato gráfico abstrato para substituir por uma foto profissional de Lucas Carrari.</desc>
+  <rect width="640" height="640" fill="#07100F"/>
+  <rect x="32" y="32" width="576" height="576" rx="28" fill="#111B1A" stroke="#24423B" stroke-width="2"/>
+  <path d="M112 452C149.4 388.8 218.2 347 296.5 347H343.5C421.8 347 490.6 388.8 528 452V520H112V452Z" fill="#17342F"/>
+  <path d="M320 331C381.304 331 431 281.304 431 220C431 158.696 381.304 109 320 109C258.696 109 209 158.696 209 220C209 281.304 258.696 331 320 331Z" fill="#213B35"/>
+  <path d="M209 220C209 158.696 258.696 109 320 109C381.304 109 431 158.696 431 220C431 281.304 381.304 331 320 331C258.696 331 209 281.304 209 220Z" stroke="#37F0A0" stroke-width="8"/>
+  <path d="M112 452C149.4 388.8 218.2 347 296.5 347H343.5C421.8 347 490.6 388.8 528 452" stroke="#74D8FF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M176 518H464" stroke="#F6C66A" stroke-width="8" stroke-linecap="round"/>
+  <text x="320" y="582" text-anchor="middle" fill="#EAF7F2" font-family="Arial, sans-serif" font-size="34" font-weight="700">LC</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Email</title>
+  <rect width="64" height="64" rx="16" fill="#D8E4DD"/>
+  <path d="M15 21.5C15 19.567 16.567 18 18.5 18H45.5C47.433 18 49 19.567 49 21.5V42.5C49 44.433 47.433 46 45.5 46H18.5C16.567 46 15 44.433 15 42.5V21.5Z" fill="#07100F"/>
+  <path d="M18.5 22L31.999 32.047L45.5 22" stroke="#74D8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 42L28.4 33.9" stroke="#37F0A0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M45 42L35.6 33.9" stroke="#37F0A0" stroke-width="3" stroke-linecap="round"/>
+</svg>

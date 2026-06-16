@@ -1,0 +1,30 @@
+<section id="contato" class="page-section contact-section">
+  <div class="section-container contact-section__grid">
+    <div>
+      <app-section-heading
+        [eyebrow]="profile().sections.contact.eyebrow"
+        [title]="profile().sections.contact.title"
+        [description]="profile().sections.contact.description"
+      />
+
+      <div class="contact-section__links" [attr.aria-label]="profile().contactLabels.channels">
+        @for (link of socialLinks(); track link.type) {
+          <a [href]="link.url" target="_blank" rel="noreferrer">
+            <span aria-hidden="true">
+              <img [src]="link.iconPath" [alt]="link.iconAlt" width="28" height="28">
+            </span>
+            <div>
+              <strong>{{ link.label }}</strong>
+              <small>{{ link.value }}</small>
+            </div>
+          </a>
+        }
+      </div>
+    </div>
+
+    <aside class="contact-section__future glass-panel">
+      <h3>{{ profile().contactLabels.futureFormTitle }}</h3>
+      <p>{{ profile().contactLabels.futureFormDescription }}</p>
+    </aside>
+  </div>
+</section>

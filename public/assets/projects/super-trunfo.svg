@@ -1,0 +1,18 @@
+<svg width="960" height="630" viewBox="0 0 960 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Super Trunfo</title>
+  <desc id="desc">Jogo de cartas com comparação de atributos.</desc>
+  <rect width="960" height="630" fill="#07100F"/>
+  <rect x="70" y="58" width="820" height="514" rx="24" fill="#121B1A" stroke="#2E4742" stroke-width="2"/>
+  <rect x="168" y="144" width="260" height="356" rx="22" fill="#F6C66A" transform="rotate(-7 168 144)"/>
+  <rect x="532" y="132" width="260" height="356" rx="22" fill="#74D8FF" transform="rotate(7 532 132)"/>
+  <rect x="198" y="174" width="200" height="96" rx="14" fill="#07100F" opacity="0.86"/>
+  <rect x="560" y="168" width="200" height="96" rx="14" fill="#07100F" opacity="0.86"/>
+  <rect x="210" y="300" width="168" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <rect x="210" y="336" width="140" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <rect x="210" y="372" width="178" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <rect x="582" y="294" width="168" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <rect x="582" y="330" width="140" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <rect x="582" y="366" width="178" height="14" rx="7" fill="#07100F" opacity="0.65"/>
+  <circle cx="480" cy="314" r="58" fill="#37F0A0"/>
+  <text x="480" y="330" text-anchor="middle" fill="#07100F" font-family="Arial, sans-serif" font-size="38" font-weight="800">VS</text>
+</svg>

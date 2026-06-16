@@ -1,0 +1,38 @@
+<section id="experiencia" class="page-section experience-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.experience.eyebrow"
+      [title]="profile().sections.experience.title"
+      [description]="profile().sections.experience.description"
+    />
+
+    <div class="experience-section__timeline">
+      @for (experience of experiences(); track experience.company) {
+        <article class="experience-item">
+          <div class="experience-item__marker" aria-hidden="true"></div>
+          <div class="experience-item__content">
+            <div class="experience-item__topline">
+              <span>{{ experience.period }}</span>
+              <span>{{ experience.location }}</span>
+            </div>
+            <h3>{{ experience.company }}</h3>
+            <p class="experience-item__role">{{ experience.role }}</p>
+            <p>{{ experience.description }}</p>
+
+            <ul class="experience-item__activities">
+              @for (activity of experience.activities; track activity) {
+                <li>{{ activity }}</li>
+              }
+            </ul>
+
+            <ul class="tag-list">
+              @for (technology of experience.technologies; track technology) {
+                <li>{{ technology }}</li>
+              }
+            </ul>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

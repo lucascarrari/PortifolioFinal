@@ -1,0 +1,19 @@
+<section id="tecnologias" class="page-section technologies-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.technologies.eyebrow"
+      [title]="profile().sections.technologies.title"
+      [description]="profile().sections.technologies.description"
+    />
+
+    <div class="technologies-section__grid">
+      @for (technology of profile().technologies; track technology.name) {
+        <article class="technology-card" [style.--technology-accent]="technology.accent">
+          <span aria-hidden="true">{{ technology.icon }}</span>
+          <h3>{{ technology.name }}</h3>
+          <p>{{ technology.category }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

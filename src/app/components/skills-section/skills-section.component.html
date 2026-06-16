@@ -1,0 +1,37 @@
+<section id="skills" class="page-section skills-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.skills.eyebrow"
+      [title]="profile().sections.skills.title"
+      [description]="profile().sections.skills.description"
+    />
+
+    <div class="skills-section__grid">
+      @for (group of skillGroups(); track group.title) {
+        <article class="skill-card">
+          <div class="skill-card__header">
+            <span aria-hidden="true">{{ group.icon }}</span>
+            <div>
+              <h3>{{ group.title }}</h3>
+              <p>{{ group.description }}</p>
+            </div>
+          </div>
+
+          <div class="skill-card__list">
+            @for (skill of group.skills; track skill.name) {
+              <div class="skill-meter" [style.--skill-level]="skill.level + '%'">
+                <div class="skill-meter__label">
+                  <span>{{ skill.name }}</span>
+                  <strong>{{ skill.level }}%</strong>
+                </div>
+                <div class="skill-meter__track" aria-hidden="true">
+                  <span></span>
+                </div>
+              </div>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

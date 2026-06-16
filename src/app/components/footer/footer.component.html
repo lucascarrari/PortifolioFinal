@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="section-container site-footer__content">
+    <p>{{ profile().footer.copyright }}</p>
+
+    <div class="site-footer__social">
+      @for (link of socialLinks(); track link.type) {
+        <a [href]="link.url" target="_blank" rel="noreferrer" [attr.aria-label]="link.label">
+          <img [src]="link.iconPath" [alt]="link.iconAlt" width="20" height="20">
+        </a>
+      }
+    </div>
+
+    <a class="site-footer__top" href="#inicio">
+      {{ profile().footer.backToTopLabel }}
+    </a>
+  </div>
+</footer>

@@ -1,0 +1,20 @@
+<section id="formacao" class="page-section education-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.education.eyebrow"
+      [title]="profile().sections.education.title"
+      [description]="profile().sections.education.description"
+    />
+
+    <div class="education-section__grid">
+      @for (item of education(); track item.course) {
+        <article class="education-card">
+          <span>{{ item.period }}</span>
+          <h3>{{ item.course }}</h3>
+          <strong>{{ item.institution }}</strong>
+          <p>{{ item.description }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

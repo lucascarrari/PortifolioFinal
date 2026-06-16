@@ -1,0 +1,24 @@
+<svg width="960" height="630" viewBox="0 0 960 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ale Carrari E-commerce</title>
+  <desc id="desc">Vitrine de e-commerce com produtos, busca, carrinho e checkout.</desc>
+  <rect width="960" height="630" fill="#07100F"/>
+  <rect x="50" y="52" width="860" height="526" rx="24" fill="#141916" stroke="#38403A" stroke-width="2"/>
+  <rect x="86" y="92" width="788" height="76" rx="16" fill="#221C18"/>
+  <rect x="118" y="118" width="180" height="18" rx="9" fill="#F6C66A"/>
+  <rect x="590" y="114" width="176" height="28" rx="14" fill="#EAF7F2"/>
+  <circle cx="826" cy="128" r="16" fill="#37F0A0"/>
+  <rect x="86" y="206" width="788" height="110" rx="18" fill="#2B211B"/>
+  <path d="M124 276C174 216 258 216 312 276" stroke="#FF8F70" stroke-width="12" stroke-linecap="round"/>
+  <rect x="376" y="234" width="180" height="18" rx="9" fill="#EAF7F2"/>
+  <rect x="376" y="266" width="250" height="12" rx="6" fill="#8EA39B"/>
+  <rect x="86" y="360" width="168" height="150" rx="16" fill="#1E2420" stroke="#3B4740"/>
+  <rect x="282" y="360" width="168" height="150" rx="16" fill="#1E2420" stroke="#3B4740"/>
+  <rect x="478" y="360" width="168" height="150" rx="16" fill="#1E2420" stroke="#3B4740"/>
+  <rect x="674" y="360" width="200" height="150" rx="16" fill="#1E2420" stroke="#3B4740"/>
+  <path d="M142 408H200L188 462H154L142 408Z" fill="#F6C66A"/>
+  <path d="M338 408H396L384 462H350L338 408Z" fill="#74D8FF"/>
+  <path d="M534 408H592L580 462H546L534 408Z" fill="#FF8F70"/>
+  <rect x="712" y="398" width="124" height="14" rx="7" fill="#EAF7F2"/>
+  <rect x="712" y="430" width="92" height="10" rx="5" fill="#8EA39B"/>
+  <rect x="712" y="460" width="116" height="28" rx="14" fill="#37F0A0"/>
+</svg>

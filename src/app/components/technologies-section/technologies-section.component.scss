@@ -1,0 +1,66 @@
+.technologies-section {
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.technologies-section__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.technology-card {
+  --technology-accent: var(--color-cyan);
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  text-align: center;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+.technology-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--technology-accent);
+  background: color-mix(in srgb, var(--technology-accent) 12%, rgba(255, 255, 255, 0.035));
+}
+
+.technology-card span {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--technology-accent) 62%, transparent);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--technology-accent) 12%, transparent);
+  color: var(--technology-accent);
+  font-weight: 950;
+}
+
+.technology-card h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1rem;
+}
+
+.technology-card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+@media (max-width: 980px) {
+  .technologies-section__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .technologies-section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

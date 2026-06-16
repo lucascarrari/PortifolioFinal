@@ -1,0 +1,45 @@
+<section id="inicio" class="hero-section page-section" [attr.aria-labelledby]="'hero-title'">
+  <div class="section-container hero-section__grid">
+    <div class="hero-section__copy reveal-up">
+      <p class="eyebrow">{{ profile().hero.eyebrow }}</p>
+      <h1 id="hero-title">{{ profile().hero.title }}</h1>
+      <p class="hero-section__subtitle">{{ profile().hero.subtitle }}</p>
+      <p class="hero-section__description">{{ profile().hero.description }}</p>
+
+      <div class="hero-section__actions">
+        @for (action of profile().hero.actions; track action.label) {
+          <a
+            class="button"
+            [class.button--primary]="action.variant === 'primary'"
+            [class.button--secondary]="action.variant === 'secondary'"
+            [class.button--ghost]="action.variant === 'ghost'"
+            [href]="action.href"
+            [attr.download]="action.download ? '' : null"
+          >
+            {{ action.label }}
+          </a>
+        }
+      </div>
+
+      <ul class="hero-section__highlights" aria-label="Stack principal">
+        @for (highlight of profile().hero.highlights; track highlight) {
+          <li>{{ highlight }}</li>
+        }
+      </ul>
+    </div>
+
+    <aside class="hero-section__panel glass-panel reveal-up" [attr.aria-label]="profile().hero.cardTitle">
+      <div class="hero-section__portrait">
+        <img [src]="profile().profileImage" [alt]="profile().about.imageAlt" width="320" height="320">
+      </div>
+      <div>
+        <p class="hero-section__panel-title">{{ profile().hero.cardTitle }}</p>
+        <ul>
+          @for (item of profile().hero.cardItems; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

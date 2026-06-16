@@ -1,0 +1,22 @@
+<section id="certificacoes" class="page-section certifications-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.certifications.eyebrow"
+      [title]="profile().sections.certifications.title"
+      [description]="profile().sections.certifications.description"
+    />
+
+    <div class="certifications-section__grid">
+      @for (certification of certifications(); track certification.title) {
+        <article class="certification-card">
+          <div>
+            <span>{{ certification.status }}</span>
+            <h3>{{ certification.title }}</h3>
+          </div>
+          <p>{{ certification.issuer }}</p>
+          <small>{{ certification.date }}</small>
+        </article>
+      }
+    </div>
+  </div>
+</section>

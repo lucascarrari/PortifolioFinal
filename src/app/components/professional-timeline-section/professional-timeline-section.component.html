@@ -1,0 +1,26 @@
+<section id="timeline" class="page-section professional-timeline-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.timeline.eyebrow"
+      [title]="profile().sections.timeline.title"
+      [description]="profile().sections.timeline.description"
+    />
+
+    <div class="professional-timeline-section__list">
+      @for (item of profile().timeline; track item.title) {
+        <article class="timeline-card">
+          <span>{{ item.period }}</span>
+          <h3>{{ item.title }}</h3>
+          <strong>{{ item.subtitle }}</strong>
+          <p>{{ item.description }}</p>
+
+          <ul class="tag-list">
+            @for (tag of item.tags; track tag) {
+              <li>{{ tag }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+.professional-timeline-section__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.timeline-card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.timeline-card span {
+  color: var(--color-amber);
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.timeline-card h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.25rem;
+}
+
+.timeline-card strong {
+  color: var(--color-cyan);
+}
+
+.timeline-card p {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .professional-timeline-section__list {
+    grid-template-columns: 1fr;
+  }
+}

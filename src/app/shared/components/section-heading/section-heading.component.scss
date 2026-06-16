@@ -1,0 +1,22 @@
+:host {
+  display: block;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: var(--space-8);
+}
+
+.section-heading h2 {
+  margin: var(--space-2) 0 var(--space-3);
+  color: var(--color-text);
+  font-size: clamp(2rem, 2.4rem, 2.8rem);
+  line-height: 1.1;
+}
+
+.section-heading p:last-child {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}

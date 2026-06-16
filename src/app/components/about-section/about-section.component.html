@@ -1,0 +1,31 @@
+<section id="sobre" class="page-section about-section">
+  <div class="section-container">
+    <app-section-heading
+      [eyebrow]="profile().sections.about.eyebrow"
+      [title]="profile().sections.about.title"
+      [description]="profile().sections.about.description"
+    />
+
+    <div class="about-section__grid">
+      <div class="about-section__image-frame">
+        <img [src]="profile().profileImage" [alt]="profile().about.imageAlt" width="420" height="420">
+      </div>
+
+      <div class="about-section__content">
+        @for (paragraph of profile().about.body; track paragraph) {
+          <p>{{ paragraph }}</p>
+        }
+
+        <div class="about-section__stats">
+          @for (stat of profile().about.stats; track stat.label) {
+            <article class="stat-card">
+              <strong>{{ stat.value }}</strong>
+              <span>{{ stat.label }}</span>
+              <p>{{ stat.description }}</p>
+            </article>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
